@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>龍德幻境</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bg"><div class="bg-nebula"></div><div class="bg-runes"></div></div>
+
+<div id="topbar">
+  <button id="tb-back" class="tb-btn" title="返回">‹ 返回</button>
+  <div id="tb-title"></div>
+  <div class="tb-spacer"></div>
+  <button id="tb-name" class="tb-chip" title="點一下改名字"></button>
+  <div id="tb-coins" class="tb-chip coin-chip" title="龍德幣：對戰獲得，用於召喚卡牌與購買外觀"><span class="coin"></span><b id="tb-coin-n">0</b></div>
+</div>
+
+<div id="screens">
+  <section id="scr-home" class="screen"></section>
+  <section id="scr-decks" class="screen"></section>
+  <section id="scr-shop" class="screen"></section>
+  <section id="scr-lobby" class="screen"></section>
+  <section id="scr-rules" class="screen"></section>
+  <section id="scr-battle" class="screen"></section>
+</div>
+
+<div id="modal" class="hidden"></div>
+<div id="toasts"></div>
+<canvas id="fx"></canvas>
+
+<script src="js/cards.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/cardview.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/session.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
